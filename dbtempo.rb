@@ -5,20 +5,20 @@
 class Dbtempo < Formula
   desc "Database performance monitoring and query analysis CLI"
   homepage "https://dbtempo.com"
-  version "0.0.4906"
+  version "0.0.4931"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dbtempo/releases/releases/download/v0.0.4906/dbtempo_darwin_x86_64.tar.gz"
-      sha256 "99be1d8ca41e518a51c140425813a12d30ee23eef43cae51a65234d1cfaed322"
+      url "https://github.com/dbtempo/releases/releases/download/v0.0.4931/dbtempo_darwin_x86_64.tar.gz"
+      sha256 "dbf4b6f28a8651741828246624749de7553cc293ae1a086763b9d4406b85df56"
 
       define_method(:install) do
         bin.install "dbtempo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dbtempo/releases/releases/download/v0.0.4906/dbtempo_darwin_arm64.tar.gz"
-      sha256 "772bf8cb0c241a2208a8a8ba0e785415b939b7a6806bd93f06dc0f6a122bc196"
+      url "https://github.com/dbtempo/releases/releases/download/v0.0.4931/dbtempo_darwin_arm64.tar.gz"
+      sha256 "53536a148a4c501375ae746ee6c0adb7f8bfcb2a1c86a71f847cc5dea5df52f3"
 
       define_method(:install) do
         bin.install "dbtempo"
@@ -28,15 +28,15 @@ class Dbtempo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dbtempo/releases/releases/download/v0.0.4906/dbtempo_linux_x86_64.tar.gz"
-      sha256 "5305d207f55c152b714c2ba2137560e62c463e69185d32c706c6d1143a17606b"
+      url "https://github.com/dbtempo/releases/releases/download/v0.0.4931/dbtempo_linux_x86_64.tar.gz"
+      sha256 "e9b6046f0185056eec8cb5072ea1875a7f1cb5547ebc63970af6e7939e7b5d9c"
       define_method(:install) do
         bin.install "dbtempo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dbtempo/releases/releases/download/v0.0.4906/dbtempo_linux_arm64.tar.gz"
-      sha256 "4d97cd3ecb9982dd4bfbc3f3d166c202e93db883474c99d3d5b546fd93e62ca0"
+      url "https://github.com/dbtempo/releases/releases/download/v0.0.4931/dbtempo_linux_arm64.tar.gz"
+      sha256 "5ad8702ef05e11e70b7f3ec4524733a2e156ef64e6b95871148b53fd33234b8a"
       define_method(:install) do
         bin.install "dbtempo"
       end
